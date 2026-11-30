@@ -26,5 +26,47 @@
     "fonte": "The Verge",
     "enviado_em_utc": "2026-11-27T20:06:12.215594+00:00",
     "id_message": "3EB0A53D43DBEB7F5B3F07"
+  },
+  {
+    "id_unico": "anthropic-openai-propoem-limites-ia-2026-11-30",
+    "titulo": "Anthropic e OpenAI propõem pausar e regulamentar avanços da inteligência artificial",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-11-30T21:24:32.366358+00:00",
+    "id_message": "3EB01540E479C39B31BFDB"
+  },
+  {
+    "id_unico": "amazon-lanca-pacote-escritorio-agentes-ia-2026-11-30",
+    "titulo": "Amazon lança pacote de escritório nativo em inteligência artificial para rivalizar com Microsoft e Google",
+    "fonte": "Ars Technica",
+    "enviado_em_utc": "2026-11-30T21:24:39.449845+00:00",
+    "id_message": "3EB0E1C1100F321BA8C786"
+  },
+  {
+    "id_unico": "openai-modelo-astra-desvenda-misterio-historico-2026-11-30",
+    "titulo": "Novo modelo de inteligência artificial da OpenAI soluciona mistério histórico do século dezenove",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-11-30T21:24:46.444790+00:00",
+    "id_message": "3EB0AE9EE9E0FC7B4AE87F"
+  },
+  {
+    "id_unico": "google-molecule-one-laboratorio-autonomo-quimica-2026-11-30",
+    "titulo": "Google e Molecule.one descobrem nova reação química utilizando laboratório totalmente autônomo",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-11-30T21:24:53.297892+00:00",
+    "id_message": "3EB0F7AB5B0EB62E4B7C3A"
+  },
+  {
+    "id_unico": "nvidia-reforca-controle-exportacao-chips-ia-2026-11-30",
+    "titulo": "Nvidia implementa novas diretrizes de governança e monitoramento para evitar desvio de chips de inteligência artificial",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-11-30T21:25:00.379467+00:00",
+    "id_message": "3EB0A67290A710D60456D1"
+  },
+  {
+    "id_unico": "apple-acordos-imprensa-aprimorar-siri-ia-2026-11-30",
+    "titulo": "Apple firma parcerias comerciais com grandes veículos de imprensa para aprimorar inteligência da Siri",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-11-30T21:25:07.437343+00:00",
+    "id_message": "3EB028234BE9508BEA2E9B"
   }
 ]
