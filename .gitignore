@@ -1,0 +1,19 @@
+# Ambientes e segredos
+.env
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Arquivos temporários de áudio
+temp_audio/
+
+# Logs e sistema
+*.log
+.DS_Store
+Thumbs.db
