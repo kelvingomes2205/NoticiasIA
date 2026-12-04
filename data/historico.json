@@ -68,5 +68,47 @@
     "fonte": "The Verge AI",
     "enviado_em_utc": "2026-11-30T21:25:07.437343+00:00",
     "id_message": "3EB028234BE9508BEA2E9B"
+  },
+  {
+    "id_unico": "jensen-huang-depoe-no-senado-sobre-chips-nvidia-2026-12-04",
+    "titulo": "Jensen Huang depõe no Senado sobre desvio de chips da Nvidia para a China",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-04T12:58:52.815126+00:00",
+    "id_message": "3EB0B76DB07079F37008BC"
+  },
+  {
+    "id_unico": "nsa-e-big-techs-alertam-sobre-ia-quebrando-criptografia-2026-12-04",
+    "titulo": "NSA e gigantes da tecnologia aceleram transição para criptografia pós-quântica após avanços de IA",
+    "fonte": "Ars Technica",
+    "enviado_em_utc": "2026-12-04T12:58:59.627537+00:00",
+    "id_message": "3EB0DB6C0C2533392ED16E"
+  },
+  {
+    "id_unico": "openai-e-intuit-criam-nightfalcon-seguranca-2026-12-04",
+    "titulo": "OpenAI e Intuit criam o NightFalcon para identificar falhas de segurança em sistemas complexos",
+    "fonte": "OpenAI News",
+    "enviado_em_utc": "2026-12-04T12:59:06.862352+00:00",
+    "id_message": "3EB00F80C21B90E726FC6E"
+  },
+  {
+    "id_unico": "ferramentas-de-ia-recriam-angulos-de-camera-e-amd-compra-world-labs-2026-12-04",
+    "titulo": "Ferramentas de inteligência artificial recriam ângulos de câmera em vídeos reais e movimentam o mercado",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-04T12:59:15.392041+00:00",
+    "id_message": "3EB0671C472850AED373CB"
+  },
+  {
+    "id_unico": "google-lanca-pillowfort-para-criacao-de-jogos-com-ia-2026-12-04",
+    "titulo": "Google lança a ferramenta experimental Pillowfort para criação de jogos com inteligência artificial",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-04T12:59:22.215318+00:00",
+    "id_message": "3EB035398BE678825DB888"
+  },
+  {
+    "id_unico": "openai-enfrenta-denuncia-na-onu-por-impacto-ambiental-2026-12-04",
+    "titulo": "OpenAI enfrenta denúncia no Conselho de Direitos Humanos da ONU por impacto ambiental de data centers",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-04T12:59:29.070417+00:00",
+    "id_message": "3EB0702F116A0A94380AB9"
   }
 ]
