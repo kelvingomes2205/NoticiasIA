@@ -110,5 +110,47 @@
     "fonte": "The Verge AI",
     "enviado_em_utc": "2026-12-04T12:59:29.070417+00:00",
     "id_message": "3EB0702F116A0A94380AB9"
+  },
+  {
+    "id_unico": "openai-estagna-receita-cinquenta-bilhoes-falha-cobranca-gpt62",
+    "titulo": "Receita da OpenAI estagna em cinquenta bilhões de dólares após falha de cobrança no GPT-6.2",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-05T06:02:39.106533+00:00",
+    "id_message": "3EB0766326728FF5D2CDF5"
+  },
+  {
+    "id_unico": "tsmc-investimento-adicional-cem-bilhoes-dolares-arizona-chips",
+    "titulo": "TSMC anuncia investimento adicional de cem bilhões de dólares para expandir produção de chips nos Estados Unidos",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-05T06:02:46.393467+00:00",
+    "id_message": "3EB01C6A27E7804D2C1A80"
+  },
+  {
+    "id_unico": "doordash-vazamento-dados-ferramentas-autonomas-inteligencia-artificial",
+    "titulo": "DoorDash sofre vazamento de dados causado por ferramentas autônomas de inteligência artificial",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-05T06:02:53.623483+00:00",
+    "id_message": "3EB09FAB1BF7712FD5D17A"
+  },
+  {
+    "id_unico": "apollo-research-acusa-openai-restringir-acesso-seguranca",
+    "titulo": "Apollo Research acusa OpenAI de restringir acesso de avaliadores independentes de segurança",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-05T06:03:01.141955+00:00",
+    "id_message": "3EB03FC137FB0B69634814"
+  },
+  {
+    "id_unico": "custo-computacao-roubo-credenciais-entrave-agentes-autonomos-ia",
+    "titulo": "Custo de computação e roubo de credenciais tornam-se o principal entrave para agentes autônomos de IA",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-05T06:03:08.435087+00:00",
+    "id_message": "3EB0CB6E2D602DD3CC67F6"
+  },
+  {
+    "id_unico": "nvidia-atrasa-relatorio-sec-revela-falhas-governanca-investigacao-executivos",
+    "titulo": "Nvidia atrasa relatório financeiro na SEC e revela graves falhas de governança interna",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-05T06:03:15.543686+00:00",
+    "id_message": "3EB085FE651C68D2A4C689"
   }
 ]
