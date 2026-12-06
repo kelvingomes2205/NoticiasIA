@@ -152,5 +152,47 @@
     "fonte": "TechCrunch AI",
     "enviado_em_utc": "2026-12-05T06:03:15.543686+00:00",
     "id_message": "3EB085FE651C68D2A4C689"
+  },
+  {
+    "id_unico": "anthropic-selecionada-para-integrar-indice-nasdaq-100",
+    "titulo": "Anthropic é selecionada para integrar o índice Nasdaq-100 em inclusão acelerada",
+    "fonte": "Portal IN - Pompeu Vasconcelos",
+    "enviado_em_utc": "2026-12-06T05:54:24.693195+00:00",
+    "id_message": "3EB021F5100DCE3BCEE12F"
+  },
+  {
+    "id_unico": "nvidia-e-spacex-projetam-supercomputador-espacial-para-2027",
+    "titulo": "Nvidia e SpaceX firmam parceria para lançar data centers de inteligência artificial no espaço em 2027",
+    "fonte": "Portal IN - Pompeu Vasconcelos",
+    "enviado_em_utc": "2026-12-06T05:54:31.879602+00:00",
+    "id_message": "3EB0D4BA519AC83A2351EE"
+  },
+  {
+    "id_unico": "hackers-chineses-usam-ia-em-ataques-ciberneicos-contra-fbi-e-cia",
+    "titulo": "Hackers chineses utilizam ferramentas de inteligência artificial em ataques cibernéticos contra o FBI e a CIA",
+    "fonte": "Poder360",
+    "enviado_em_utc": "2026-12-06T05:54:39.055680+00:00",
+    "id_message": "3EB0B9BE009A2F2C522C0B"
+  },
+  {
+    "id_unico": "youtube-exclui-faixas-totalmente-geradas-por-ia-de-pagamentos-de-assinantes",
+    "titulo": "YouTube altera regras de monetização para excluir faixas totalmente geradas por inteligência artificial",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-06T05:55:02.836209+00:00",
+    "id_message": "3EB02AD3669FD344A8DD11"
+  },
+  {
+    "id_unico": "openai-e-anthropic-descobrem-vulnerabilidades-matematicas-na-criptografia",
+    "titulo": "OpenAI e Anthropic revelam ter encontrado vulnerabilidades matemáticas na criptografia da internet",
+    "fonte": "OpenAI News",
+    "enviado_em_utc": "2026-12-06T05:55:19.477954+00:00",
+    "id_message": "3EB055F5A69B101C1819BD"
+  },
+  {
+    "id_unico": "odyssey-desenvolve-modelos-de-mundo-treinados-com-video-para-robotica",
+    "titulo": "Startup Odyssey aposta em modelos de mundo treinados com vídeo para revolucionar a robótica",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-06T05:55:37.519034+00:00",
+    "id_message": "3EB0F9286D1927BC1B2077"
   }
 ]
