@@ -236,5 +236,47 @@
     "fonte": "O Cafezinho",
     "enviado_em_utc": "2026-12-07T06:14:42.889210+00:00",
     "id_message": "3EB0EE02149C2631F43A9D"
+  },
+  {
+    "id_unico": "nvidia-microsoft-openai-interoperabilidade-agentes-2026-12-08",
+    "titulo": "Nvidia, Microsoft e OpenAI anunciam aliança para criar padrões de interoperabilidade entre agentes de IA",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-08T09:49:38.709127+00:00",
+    "id_message": "3EB0547E1640DEE9B7088A"
+  },
+  {
+    "id_unico": "acordo-nvidia-china-tecnologia-mellanox-deepseek-2026-12-08",
+    "titulo": "Acordo confidencial da Nvidia com reguladores chineses permitiu avanço do modelo DeepSeek V3",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-08T09:49:46.200964+00:00",
+    "id_message": "3EB0CB929FE1550C1CDB2E"
+  },
+  {
+    "id_unico": "openai-solicita-arquivamento-processos-responsabilidade-chatgpt-2026-12-08",
+    "titulo": "OpenAI pede arquivamento de processos sobre responsabilidade civil em conversas do ChatGPT",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-08T09:49:53.581272+00:00",
+    "id_message": "3EB04779600DD977873840"
+  },
+  {
+    "id_unico": "tesla-spacex-cancelam-fusao-divergencia-valoracao-2026-12-08",
+    "titulo": "Tesla e SpaceX encerram negociações de fusão por divergências de valoração de mercado",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-08T09:50:02.582571+00:00",
+    "id_message": "3EB0AD8BE68BA7333B9A30"
+  },
+  {
+    "id_unico": "cohere-lanca-transcribe-2-modelo-nano-dispositivos-locais-2026-12-08",
+    "titulo": "Cohere apresenta modelo Transcribe 2 e lança variante Nano para execução local",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-08T09:50:12.450930+00:00",
+    "id_message": "3EB0A2D566CEA526C9DF12"
+  },
+  {
+    "id_unico": "suno-propoe-rotulo-identificar-participacao-humana-musica-ia-2026-12-08",
+    "titulo": "Suno propõe novo sistema de rotulagem para diferenciar faixas criadas com participação humana",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-08T09:50:20.700493+00:00",
+    "id_message": "3EB015EFD2115D8E79A801"
   }
 ]
