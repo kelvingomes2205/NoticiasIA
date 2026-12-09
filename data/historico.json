@@ -278,5 +278,40 @@
     "fonte": "TechCrunch AI",
     "enviado_em_utc": "2026-12-08T09:50:20.700493+00:00",
     "id_message": "3EB015EFD2115D8E79A801"
+  },
+  {
+    "id_unico": "niantic-spatial-lanca-modelo-vega-mapeamento-3d-2026-12-09",
+    "titulo": "Niantic Spatial apresenta modelo de IA Vega para mapeamento 3D e navegação robótica",
+    "fonte": "MIT Technology Review",
+    "enviado_em_utc": "2026-12-09T09:38:47.290758+00:00",
+    "id_message": "3EB01A14D82153B693A965"
+  },
+  {
+    "id_unico": "canva-lanca-agente-ia-cora-para-design-multiplataforma-2026-12-09",
+    "titulo": "Canva lança a agente de inteligência artificial Cora para criação de designs integrados",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2026-12-09T09:38:54.342148+00:00",
+    "id_message": "3EB0A2871B648470F8D150"
+  },
+  {
+    "id_unico": "google-anuncia-modelo-imagem-nano-banana-3-no-gemini-2026-12-09",
+    "titulo": "Google lança modelo Nano Banana 3 com edição de precisão no aplicativo Gemini",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2026-12-09T09:39:01.938578+00:00",
+    "id_message": "3EB0C9CFC567F8BB6E79CA"
+  },
+  {
+    "id_unico": "startup-concept-capta-18-milhoes-para-agentes-colaborativos-2026-12-09",
+    "titulo": "Startup Concept capta 18 milhões de dólares para desenvolver agentes de IA para empresas",
+    "fonte": "TechCrunch",
+    "enviado_em_utc": "2026-12-09T09:39:08.860466+00:00",
+    "id_message": "3EB0FFA5ECA6385A9D95FD"
+  },
+  {
+    "id_unico": "nothing-lanca-fone-ear-note-com-gravador-e-resumo-de-reunioes-2026-12-09",
+    "titulo": "Nothing apresenta fone de ouvido Ear Note com gravador e transcrição por inteligência artificial",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2026-12-09T09:39:15.715473+00:00",
+    "id_message": "3EB0244158415D50B18B4F"
   }
 ]
