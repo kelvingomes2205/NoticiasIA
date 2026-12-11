@@ -313,5 +313,47 @@
     "fonte": "The Verge",
     "enviado_em_utc": "2026-12-09T09:39:15.715473+00:00",
     "id_message": "3EB0244158415D50B18B4F"
+  },
+  {
+    "id_unico": "vulnerabilidade-windows-descoberta-ia-explorada-agentes-autonomos-2026-12-11",
+    "titulo": "Vulnerabilidade crítica no Windows é descoberta por IA e explorada por hackers com agentes autônomos",
+    "fonte": "Ars Technica",
+    "enviado_em_utc": "2026-12-11T13:42:58.374405+00:00",
+    "id_message": "3EB0AC3665281D83DD1474"
+  },
+  {
+    "id_unico": "engenheiro-google-pede-demissao-protesto-seguranca-ia-2026-12-11",
+    "titulo": "Engenheiro sênior da Google pede demissão em protesto contra avanço descontrolado de IA e contratos militares",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-11T13:43:05.991060+00:00",
+    "id_message": "3EB0AF6613AE8EC5AC8749"
+  },
+  {
+    "id_unico": "nvidia-planeja-reter-propriedade-hardware-conter-contrabando-2026-12-11",
+    "titulo": "Nvidia planeja reter propriedade de infraestrutura de IA para conter contrabando de chips",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-11T13:43:13.147959+00:00",
+    "id_message": "3EB0F5DB20ABCFF69FE459"
+  },
+  {
+    "id_unico": "meta-restringe-agentes-ia-whatsapp-investigacao-antitruste-2026-12-11",
+    "titulo": "Meta restringe agentes de IA de terceiros no WhatsApp e entra na mira de reguladores antitruste",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-11T13:43:20.562221+00:00",
+    "id_message": "3EB0F820545F3390CA4A9D"
+  },
+  {
+    "id_unico": "elizabeth-warren-propoe-prisao-executivos-regras-severas-ia-2026-12-11",
+    "titulo": "Senadora Elizabeth Warren propõe prisão para executivos e regras severas para o setor de IA",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-11T13:43:33.423309+00:00",
+    "id_message": "3EB0F2ED313863BF6874E4"
+  },
+  {
+    "id_unico": "apple-atualiza-homeview-suporte-assistentes-chatgpt-claude-2026-12-11",
+    "titulo": "Apple atualiza tela inteligente HomeView com suporte a assistentes como ChatGPT e Claude",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-11T13:43:41.806730+00:00",
+    "id_message": "3EB0867C6EAD45B3F2435B"
   }
 ]
