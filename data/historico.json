@@ -355,5 +355,40 @@
     "fonte": "The Verge AI",
     "enviado_em_utc": "2026-12-11T13:43:41.806730+00:00",
     "id_message": "3EB0867C6EAD45B3F2435B"
+  },
+  {
+    "id_unico": "openai-lanca-gpt-6-3-astra-com-compreensao-nativa-de-audio-e-video",
+    "titulo": "OpenAI lança modelo GPT-6.3 Astra com processamento nativo de áudio e vídeo",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-12T13:42:37.916255+00:00",
+    "id_message": "3EB01B8DCF4F7032993EFD"
+  },
+  {
+    "id_unico": "google-atualiza-detector-synthid-para-verificar-credenciais-c2pa",
+    "titulo": "Google atualiza detector SynthID para identificar credenciais C2PA em mídias de IA",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-12T13:42:45.397983+00:00",
+    "id_message": "3EB00781A54C00BE0393B2"
+  },
+  {
+    "id_unico": "karman-capta-320-milhoes-para-sistemas-de-refrigeracao-de-data-centers",
+    "titulo": "Startup Karman capta 320 milhões de dólares para refrigeração ecológica de data centers",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-12T13:42:52.566301+00:00",
+    "id_message": "3EB0D69E2093DF1CA439E8"
+  },
+  {
+    "id_unico": "hyprlabs-apresenta-roobot-robo-autonomo-de-entregas-sem-taxa",
+    "titulo": "Hyprlabs apresenta Roobot, robô autônomo de entregas com modelo sem taxas",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-12T13:42:59.738824+00:00",
+    "id_message": "3EB0EB3453BF434AB09DE9"
+  },
+  {
+    "id_unico": "governo-federal-anuncia-instituto-de-inteligencia-artificial-no-recife",
+    "titulo": "Ministério da Ciência e Tecnologia lança Instituto de Inteligência Artificial no Recife",
+    "fonte": "Blog do Alberes Xavier",
+    "enviado_em_utc": "2026-12-12T13:43:07.111559+00:00",
+    "id_message": "3EB0938B7BE11A05B571D9"
   }
 ]
