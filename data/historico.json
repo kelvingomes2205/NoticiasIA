@@ -390,5 +390,40 @@
     "fonte": "Blog do Alberes Xavier",
     "enviado_em_utc": "2026-12-12T13:43:07.111559+00:00",
     "id_message": "3EB0938B7BE11A05B571D9"
+  },
+  {
+    "id_unico": "pesquisadores-usam-jogos-para-distrair-agentes-de-ia-2026-12-13",
+    "titulo": "Pesquisadores usam jogos clássicos para distrair e desacelerar ataques de IA",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2026-12-13T11:42:45.289845+00:00",
+    "id_message": "3EB09A3B5BC44DC79F611B"
+  },
+  {
+    "id_unico": "ex-funcionarios-de-ia-defendem-lei-contra-autoaperfeicoamento-2026-12-13",
+    "titulo": "Ex-funcionários da OpenAI e Anthropic pressionam por leis para conter avanço da IA",
+    "fonte": "TechCrunch",
+    "enviado_em_utc": "2026-12-13T11:43:22.988262+00:00",
+    "id_message": "3EB0AFC602FF3607F3B9C9"
+  },
+  {
+    "id_unico": "google-suspende-contrato-com-startup-de-rotulagem-mercor-2026-12-13",
+    "titulo": "Google suspende parceria com startup de rotulagem de dados Mercor",
+    "fonte": "TechCrunch",
+    "enviado_em_utc": "2026-12-13T11:43:31.126522+00:00",
+    "id_message": "3EB0C0466991C268366324"
+  },
+  {
+    "id_unico": "openai-divulga-metricas-de-energia-e-enfrenta-criticas-2026-12-13",
+    "titulo": "OpenAI divulga consumo de energia por consulta no ChatGPT mas enfrenta críticas",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2026-12-13T11:43:38.817717+00:00",
+    "id_message": "3EB05F66FE822839AD99D4"
+  },
+  {
+    "id_unico": "estudo-revela-respostas-opostas-entre-chatgpt-e-gemini-2026-12-13",
+    "titulo": "ChatGPT e Gemini dão respostas opostas a perguntas políticas em estudo",
+    "fonte": "UOL",
+    "enviado_em_utc": "2026-12-13T11:43:46.243162+00:00",
+    "id_message": "3EB073CB236B16199ADEDA"
   }
 ]
