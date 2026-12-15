@@ -425,5 +425,47 @@
     "fonte": "UOL",
     "enviado_em_utc": "2026-12-13T11:43:46.243162+00:00",
     "id_message": "3EB073CB236B16199ADEDA"
+  },
+  {
+    "id_unico": "google-lanca-modelo-lyria-4-geracao-musica-ia-2026-12-15",
+    "titulo": "Google lança modelo Lyria 4 para geração e edição detalhada de músicas por inteligência artificial",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-15T18:25:17.704006+00:00",
+    "id_message": "3EB0A8CCE54C36545DEE4E"
+  },
+  {
+    "id_unico": "nvidia-pausa-envio-chips-ia-china-investigacoes-2026-12-15",
+    "titulo": "Nvidia suspende envio de chips de inteligência artificial para a China após investigações nos Estados Unidos",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-15T18:25:25.323137+00:00",
+    "id_message": "3EB0C4459FC9C21F641A64"
+  },
+  {
+    "id_unico": "wikimedia-relata-custos-triplicados-trafego-robos-ia-2026-12-15",
+    "titulo": "Wikimedia relata custos de hardware triplicados devido ao tráfego intenso de robôs de inteligência artificial",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-15T18:25:32.760910+00:00",
+    "id_message": "3EB0D7C6FA883D36733357"
+  },
+  {
+    "id_unico": "neuralwatt-software-dobra-capacidade-inferencia-ia-2026-12-15",
+    "titulo": "Startup Neuralwatt desenvolve software que promete dobrar a capacidade de inferência sem novos gastos de energia",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-15T18:25:40.072712+00:00",
+    "id_message": "3EB05AB7856D9D43FD6281"
+  },
+  {
+    "id_unico": "openai-relatorio-adocao-agentes-ia-corporativos-2026-12-15",
+    "titulo": "Relatório da OpenAI revela salto no uso corporativo de agentes de inteligência artificial em 2026",
+    "fonte": "OpenAI News",
+    "enviado_em_utc": "2026-12-15T18:25:47.725659+00:00",
+    "id_message": "3EB0F388452313C68FCD7A"
+  },
+  {
+    "id_unico": "anthropic-lanca-criacao-widgets-customizados-claude-2026-12-15",
+    "titulo": "Anthropic lança recurso para criação de widgets personalizados no Claude em celulares",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-15T18:25:59.222696+00:00",
+    "id_message": "3EB0AE703502C88FC34E5D"
   }
 ]
