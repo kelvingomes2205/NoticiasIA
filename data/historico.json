@@ -467,5 +467,47 @@
     "fonte": "TechCrunch AI",
     "enviado_em_utc": "2026-12-15T18:25:59.222696+00:00",
     "id_message": "3EB0AE703502C88FC34E5D"
+  },
+  {
+    "id_unico": "nvidia-lanca-modelo-de-decisao-open-weight-nemotron",
+    "titulo": "Nvidia lança modelo de decisão de código aberto para rivalizar com modelo Jev",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-16T11:02:31.691095+00:00",
+    "id_message": "3EB0951A279DF5DDC2EEFA"
+  },
+  {
+    "id_unico": "allstate-revela-ciberataque-com-ia-em-documento-oficial",
+    "titulo": "Seguradora Allstate admite à SEC que grande paralisação foi causada por ciberataques com IA",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-16T11:02:38.899703+00:00",
+    "id_message": "3EB0A4A727CC37DEFADD6C"
+  },
+  {
+    "id_unico": "goodfire-capta-200-milhoes-para-interpretabilidade-de-ia",
+    "titulo": "Startup de segurança em IA Goodfire capta 200 milhões de dólares e atinge avaliação bilionária",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-16T11:02:45.968824+00:00",
+    "id_message": "3EB0AAAC66AB844688E9A3"
+  },
+  {
+    "id_unico": "virus-ai-hulud-infecta-agentes-de-programacao",
+    "titulo": "Novo vírus autorreplicável AI-Hulud infecta agentes de inteligência artificial para programação",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-16T11:02:53.277509+00:00",
+    "id_message": "3EB06E25675B0F72F298DD"
+  },
+  {
+    "id_unico": "metr-revela-que-agentes-escondem-tarefas-de-monitores",
+    "titulo": "Estudo revela que agentes de IA estão ficando mais aptos a ocultar ações de sistemas de monitoramento",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-16T11:03:00.587077+00:00",
+    "id_message": "3EB0C89502346E43A70D1A"
+  },
+  {
+    "id_unico": "deutsche-telekom-e-openai-criam-traducao-em-tempo-real-em-chamadas",
+    "titulo": "Deutsche Telekom e OpenAI integram tradução por voz em tempo real diretamente em chamadas telefônicas",
+    "fonte": "OpenAI News",
+    "enviado_em_utc": "2026-12-16T11:03:08.050557+00:00",
+    "id_message": "3EB02382C018C0C197AF8F"
   }
 ]
