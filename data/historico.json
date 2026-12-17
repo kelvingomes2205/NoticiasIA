@@ -509,5 +509,47 @@
     "fonte": "OpenAI News",
     "enviado_em_utc": "2026-12-16T11:03:08.050557+00:00",
     "id_message": "3EB02382C018C0C197AF8F"
+  },
+  {
+    "id_unico": "estados-americanos-processam-empresas-de-ia-por-risco-ultraperigoso",
+    "titulo": "Quatro estados norte-americanos processam gigantes de inteligência artificial alegando risco à segurança pública",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2026-12-17T04:40:42.225483+00:00",
+    "id_message": "3EB0881EA8E3EEF2BA0CFE"
+  },
+  {
+    "id_unico": "ex-pesquisadores-acusam-anthropic-e-openai-de-afrouxar-regras-de-seguranca",
+    "titulo": "Ex-pesquisadores acusam Anthropic e OpenAI de afrouxar padrões de segurança por pressão comercial",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-17T04:40:52.410084+00:00",
+    "id_message": "3EB0525911899C00688F69"
+  },
+  {
+    "id_unico": "google-lanca-modelo-titanium-dedicado-a-ciberseguranca",
+    "titulo": "Google lança modelo Titanium dedicado ao combate de ameaças em cibersegurança",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-17T04:40:59.481176+00:00",
+    "id_message": "3EB0DF32CA0C04005355E7"
+  },
+  {
+    "id_unico": "google-paga-um-bilhao-de-dolares-e-revisa-ia-nas-escolas",
+    "titulo": "Google fecha acordo de um bilhão de dólares com a FTC e altera uso de IA nas escolas",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-17T04:41:06.757982+00:00",
+    "id_message": "3EB0DBE5334FA977473EC4"
+  },
+  {
+    "id_unico": "meta-atualiza-agente-muse-com-videos-e-oculos-inteligentes",
+    "titulo": "Meta lança geração de vídeos e integra o agente Muse aos seus óculos inteligentes",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-17T04:41:13.782136+00:00",
+    "id_message": "3EB0C7BAB203DB3A89BC10"
+  },
+  {
+    "id_unico": "adobe-permite-desativar-recursos-de-ia-generativa-no-photoshop",
+    "titulo": "Adobe disponibiliza opção para desativar ferramentas de IA generativa no Photoshop",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-17T04:41:20.818150+00:00",
+    "id_message": "3EB05748BA62A362DCF159"
   }
 ]
