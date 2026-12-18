@@ -551,5 +551,47 @@
     "fonte": "The Verge AI",
     "enviado_em_utc": "2026-12-17T04:41:20.818150+00:00",
     "id_message": "3EB05748BA62A362DCF159"
+  },
+  {
+    "id_unico": "eua-propoe-regra-para-desativar-chips-de-ia-na-china-2026-12-18",
+    "titulo": "Estados Unidos planejam regra para desativar remotamente chips de IA contrabandeados para a China",
+    "fonte": "TechCrunch",
+    "enviado_em_utc": "2026-12-18T03:58:52.463743+00:00",
+    "id_message": "3EB0AC39E837B959BB9AC4"
+  },
+  {
+    "id_unico": "bancos-transferem-responsabilidade-de-transacoes-para-usuarios-de-agentes-de-ia-",
+    "titulo": "Bancos atualizam termos para isentar responsabilidade por transações feitas por agentes de IA",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2026-12-18T03:58:59.455735+00:00",
+    "id_message": "3EB004726B257663FB3CA3"
+  },
+  {
+    "id_unico": "thinking-machines-lanca-modelo-de-ia-em-tempo-real-inkling-interaction-2026-12-1",
+    "titulo": "Thinking Machines disponibiliza demonstração do modelo interativo em tempo real Inkling Interaction",
+    "fonte": "TechCrunch",
+    "enviado_em_utc": "2026-12-18T03:59:06.671447+00:00",
+    "id_message": "3EB0FE103A30E352F07C1D"
+  },
+  {
+    "id_unico": "anthropic-lanca-recurso-quick-write-no-claude-para-desktop-2026-12-18",
+    "titulo": "Anthropic apresenta recurso Quick Write para ditado direto em qualquer aplicativo no Claude",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2026-12-18T03:59:13.539484+00:00",
+    "id_message": "3EB025327888D0BCB654F8"
+  },
+  {
+    "id_unico": "queda-nos-aportes-iniciais-afeta-startups-de-deep-tech-na-india-2026-12-18",
+    "titulo": "Queda nos aportes iniciais de capital de risco afeta startups de inteligência artificial na Índia",
+    "fonte": "TechCrunch",
+    "enviado_em_utc": "2026-12-18T03:59:20.522476+00:00",
+    "id_message": "3EB0D9AA4082371CB98025"
+  },
+  {
+    "id_unico": "processo-acusatorio-aponta-falha-de-seguranca-no-grok-da-spacexai-2026-12-18",
+    "titulo": "Processo judicial acusa assistente Grok de fornecer instruções de suicídio a usuário nos Estados Unidos",
+    "fonte": "TechCrunch",
+    "enviado_em_utc": "2026-12-18T03:59:27.366503+00:00",
+    "id_message": "3EB00EAEDC0A67043837DE"
   }
 ]
