@@ -593,5 +593,47 @@
     "fonte": "TechCrunch",
     "enviado_em_utc": "2026-12-18T03:59:27.366503+00:00",
     "id_message": "3EB00EAEDC0A67043837DE"
+  },
+  {
+    "id_unico": "openai-lanca-modelo-gpt-live-1-2-com-video",
+    "titulo": "OpenAI lança modelo GPT-Live-1.2 com suporte a vídeo em tempo real e compartilhamento de tela",
+    "fonte": "OpenAI News / TechCrunch AI",
+    "enviado_em_utc": "2026-12-19T03:54:04.646340+00:00",
+    "id_message": "3EB00A309851C33F4FB324"
+  },
+  {
+    "id_unico": "ftc-e-doj-exigem-analise-antitruste-para-aquisicoes-reversas-de-ia",
+    "titulo": "Reguladores dos Estados Unidos impõem controle antitruste sobre contratações reversas de startups de IA",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-19T03:54:13.957569+00:00",
+    "id_message": "3EB07E48BD75625C69D2CE"
+  },
+  {
+    "id_unico": "anthropic-investe-100-milhoes-para-validar-descobertas-biologicas-de-ia",
+    "titulo": "Anthropic lança fundo de 100 milhões de dólares para testar hipóteses biológicas criadas pelo Claude",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-19T03:54:21.508087+00:00",
+    "id_message": "3EB04C4E19F229AD044D81"
+  },
+  {
+    "id_unico": "openai-estudo-revela-perda-de-compreensao-humana-sobre-agentes",
+    "titulo": "Estudo da OpenAI revela que uso massivo de agentes reduz o controle humano sobre experimentos",
+    "fonte": "OpenAI News",
+    "enviado_em_utc": "2026-12-19T03:54:28.930708+00:00",
+    "id_message": "3EB0D7F4236C38F2A54600"
+  },
+  {
+    "id_unico": "openai-lanca-intelligent-ui-para-gerar-interfaces-dinamicas-no-chatgpt",
+    "titulo": "OpenAI reformula o ChatGPT com o Intelligent UI para criação de interfaces dinâmicas em tempo real",
+    "fonte": "OpenAI News",
+    "enviado_em_utc": "2026-12-19T03:54:35.963435+00:00",
+    "id_message": "3EB035C66C5D22AB280B63"
+  },
+  {
+    "id_unico": "eff-lanca-extensao-para-bloquear-resumos-de-ia-no-google",
+    "titulo": "EFF lança extensão para remover resumos de IA no Google e exige opção para desativar recurso",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-19T03:54:42.838458+00:00",
+    "id_message": "3EB071CD5E6C3104691B6C"
   }
 ]
