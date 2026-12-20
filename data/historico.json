@@ -635,5 +635,40 @@
     "fonte": "TechCrunch AI",
     "enviado_em_utc": "2026-12-19T03:54:42.838458+00:00",
     "id_message": "3EB071CD5E6C3104691B6C"
+  },
+  {
+    "id_unico": "anthropic-restringe-pesquisa-de-ia-no-modelo-opus",
+    "titulo": "Anthropic decide bloquear pesquisas de pré-treinamento no novo modelo Opus",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-20T03:43:05.883240+00:00",
+    "id_message": "3EB0B2588F2CEC990BE803"
+  },
+  {
+    "id_unico": "denuncia-na-faa-alerta-para-falhas-de-seguranca-por-ia-no-controle-aereo",
+    "titulo": "Controlador da autoridade de aviação dos Estados Unidos faz denúncia contra sistema de IA",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-20T03:43:12.862915+00:00",
+    "id_message": "3EB07BF467481695E380B4"
+  },
+  {
+    "id_unico": "executivos-da-epic-games-geram-debate-sobre-criacao-de-jogos-por-ia",
+    "titulo": "Executivo da Epic Games afirma que inteligência artificial poderá criar jogos do porte de GTA",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-20T03:43:19.953510+00:00",
+    "id_message": "3EB0A59D01B2F444B6DDC7"
+  },
+  {
+    "id_unico": "estudo-da-microsoft-projeta-transformacoes-da-ia-no-trabalho-para-2026",
+    "titulo": "Microsoft lança relatório anual analisando o impacto da inteligência artificial no trabalho",
+    "fonte": "Brasil Inovador",
+    "enviado_em_utc": "2026-12-20T03:43:26.787705+00:00",
+    "id_message": "3EB09202BB502E4DBAD1A5"
+  },
+  {
+    "id_unico": "prefeitura-de-limeira-adota-oculos-inteligentes-com-ia-para-acessibilidade",
+    "titulo": "Limeira distribui óculos com inteligência artificial para pessoas com deficiência visual",
+    "fonte": "Notícia de Limeira",
+    "enviado_em_utc": "2026-12-20T03:43:33.692811+00:00",
+    "id_message": "3EB07254FE53D22B88BADA"
   }
 ]
