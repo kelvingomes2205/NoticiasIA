@@ -670,5 +670,47 @@
     "fonte": "Notícia de Limeira",
     "enviado_em_utc": "2026-12-20T03:43:33.692811+00:00",
     "id_message": "3EB07254FE53D22B88BADA"
+  },
+  {
+    "id_unico": "superhuman-paga-milhoes-acordo-direitos-ia-2026-12-23",
+    "titulo": "Superhuman paga milhões em acordo judicial por uso indevido de nomes em recurso de IA",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-23T04:49:37.780487+00:00",
+    "id_message": "3EB05ECAD96F881CA93631"
+  },
+  {
+    "id_unico": "friend-reformula-pendente-ia-assinatura-mil-dolares-2026-12-23",
+    "titulo": "Startup do pendente de IA Friend reformula serviço e cobra mil dólares por mês",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-23T04:49:49.345860+00:00",
+    "id_message": "3EB0B71CA61E3AA5A78002"
+  },
+  {
+    "id_unico": "matematicos-exigem-transparencia-openai-descobertas-2026-12-23",
+    "titulo": "Matemáticos cobram transparência da OpenAI após alegações sobre problemas do milênio",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-23T04:49:56.483420+00:00",
+    "id_message": "3EB0AF9C4A34EB3C5DEF0A"
+  },
+  {
+    "id_unico": "cognition-lanca-agente-devin-para-ios-2026-12-23",
+    "titulo": "Cognition lança assistente de programação com IA Devin para iPhone e iPad",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-23T04:50:03.635739+00:00",
+    "id_message": "3EB051129B472CE91CE02C"
+  },
+  {
+    "id_unico": "eua-e-laboratorios-restringem-ia-criptografia-2026-12-23",
+    "titulo": "Laboratórios de IA restringem ferramentas de criptanálise após alerta de segurança nos EUA",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-23T04:50:10.914645+00:00",
+    "id_message": "3EB070BA85CF76BB8EAF71"
+  },
+  {
+    "id_unico": "google-admite-queda-de-trafego-busca-ia-2026-12-23",
+    "titulo": "Google admite em publicação removida que busca por IA reduz tráfego de sites",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-23T04:50:17.945602+00:00",
+    "id_message": "3EB0B27ED9CCAB33E6A695"
   }
 ]
