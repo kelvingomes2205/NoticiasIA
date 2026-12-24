@@ -712,5 +712,47 @@
     "fonte": "The Verge AI",
     "enviado_em_utc": "2026-12-23T04:50:17.945602+00:00",
     "id_message": "3EB0B27ED9CCAB33E6A695"
+  },
+  {
+    "id_unico": "sam-altman-propoe-agencia-federal-regulacao-ia-2026-12-24",
+    "titulo": "Sam Altman propõe criação de agência federal nos Estados Unidos para regular IA superinteligente",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-24T04:54:56.577366+00:00",
+    "id_message": "3EB0F162445114E4BF1550"
+  },
+  {
+    "id_unico": "metr-revela-falhas-controle-agentes-autonomos-anthropic-2026-12-24",
+    "titulo": "Relatório da METR revela falhas de controle humano em agentes autônomos da Anthropic",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-24T04:55:04.158940+00:00",
+    "id_message": "3EB0601E4FF3CBF3291449"
+  },
+  {
+    "id_unico": "palo-alto-networks-adquire-terra-security-defesa-ia-2026-12-24",
+    "titulo": "Palo Alto Networks compra startup Terra Security por 550 milhões de dólares para barrar ataques de IA",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-24T04:55:11.270134+00:00",
+    "id_message": "3EB065A563E89D1A967B91"
+  },
+  {
+    "id_unico": "cloudflare-registra-aumento-incidentes-ciberataques-ia-2026-12-24",
+    "titulo": "Cloudflare registra salto de 3000 por cento em chamados por ciberataques movidos por IA",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-24T04:55:18.414975+00:00",
+    "id_message": "3EB0B434A10BB1A8107705"
+  },
+  {
+    "id_unico": "meta-revela-recurso-privacidade-oculto-oculos-inteligentes-2026-12-24",
+    "titulo": "Meta afirma que óculos inteligentes possuem filtro oculto de privacidade e gera controvérsia",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-24T04:55:25.354578+00:00",
+    "id_message": "3EB0B0668A1580E53B310A"
+  },
+  {
+    "id_unico": "immortal-protocols-lanca-violet-phone-programacao-ia-2026-12-24",
+    "titulo": "Immortal Protocols lança smartphone focado em criação de aplicativos por inteligência artificial",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-24T04:55:32.463392+00:00",
+    "id_message": "3EB09C92695C07AF9EA1CF"
   }
 ]
