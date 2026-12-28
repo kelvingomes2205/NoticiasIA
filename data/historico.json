@@ -796,5 +796,40 @@
     "fonte": "Campo Grande News",
     "enviado_em_utc": "2026-12-26T04:39:57.045484+00:00",
     "id_message": "3EB007E5E6B6E528A04F45"
+  },
+  {
+    "id_unico": "trump-alerta-projeto-controle-exportacao-chips-ia-2026-12-28",
+    "titulo": "Trump alerta que nova lei de exportacao de chips de IA pode provocar conflito com a China",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-28T04:50:16.298187+00:00",
+    "id_message": "3EB026D301B099E4F782AB"
+  },
+  {
+    "id_unico": "google-implementa-travas-gemini-seguranca-criptografica-2026-12-28",
+    "titulo": "Google atualiza Gemini com travas de seguranca para proteger sistemas de criptografia",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-28T04:50:24.107239+00:00",
+    "id_message": "3EB04F215A10CAF52AD32B"
+  },
+  {
+    "id_unico": "onda-ciberataques-ia-atinge-empresas-pagamento-asia-2026-12-28",
+    "titulo": "Ciberataques impulsionados por inteligencia artificial atingem dezenas de empresas de pagamento na Asia",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-28T04:50:31.637518+00:00",
+    "id_message": "3EB08A0C029CFB7B1A6D69"
+  },
+  {
+    "id_unico": "singapura-processa-empresas-transferencia-ilegal-chips-nvidia-2026-12-28",
+    "titulo": "Singapura acusa cinco pessoas e sete empresas por esquema ilegal de envio de chips de IA",
+    "fonte": "G1",
+    "enviado_em_utc": "2026-12-28T04:50:38.763778+00:00",
+    "id_message": "3EB099A2A8AB2066C1FEEF"
+  },
+  {
+    "id_unico": "adocao-ia-agentica-enfrenta-gargalo-divida-tecnica-empresas-2026-12-28",
+    "titulo": "Adocao de inteligencia artificial agentica esbarra na divida tecnologica das empresas",
+    "fonte": "AgroRevenda",
+    "enviado_em_utc": "2026-12-28T04:50:45.755326+00:00",
+    "id_message": "3EB01430E44FC476CBB77B"
   }
 ]
