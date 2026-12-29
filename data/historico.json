@@ -831,5 +831,47 @@
     "fonte": "AgroRevenda",
     "enviado_em_utc": "2026-12-28T04:50:45.755326+00:00",
     "id_message": "3EB01430E44FC476CBB77B"
+  },
+  {
+    "id_unico": "impacto-da-ia-no-mercado-de-trabalho-e-vulnerabilidades-2027",
+    "titulo": "Aumento de falhas de codigo por inteligencia artificial impulsiona demanda por profissionais de ciberseguranca",
+    "fonte": "TechCrunch",
+    "enviado_em_utc": "2026-12-29T05:57:40.942802+00:00",
+    "id_message": "3EB0074FCD10E82FA35F00"
+  },
+  {
+    "id_unico": "proposta-de-perplexidade-como-limite-de-seguranca-em-ia",
+    "titulo": "OpenAI e Anthropic debatem uso do indice de perplexidade como metrica global para desacelerar modelos",
+    "fonte": "TechCrunch",
+    "enviado_em_utc": "2026-12-29T05:57:51.112728+00:00",
+    "id_message": "3EB0F44E369644FE51E48F"
+  },
+  {
+    "id_unico": "estrategia-de-startups-de-ia-frente-a-expansao-dos-laboratorios",
+    "titulo": "Startups de inteligencia artificial criam estrategias para prosperar diante do avanco da OpenAI e Anthropic",
+    "fonte": "TechCrunch",
+    "enviado_em_utc": "2026-12-29T05:57:58.300621+00:00",
+    "id_message": "3EB0C6B73585F9DF70F1AA"
+  },
+  {
+    "id_unico": "falha-de-seguranca-zero-day-agente-muse-meta",
+    "titulo": "Pesquisador descobre vulnerabilidade critica no agente de inteligencia artificial Muse da Meta",
+    "fonte": "Ars Technica",
+    "enviado_em_utc": "2026-12-29T05:58:05.812436+00:00",
+    "id_message": "3EB0943D932C52BADD506E"
+  },
+  {
+    "id_unico": "google-lanca-ai-inbox-no-gmail-para-gestao-automatizada",
+    "titulo": "Google lança recurso AI Inbox no Gmail para transformar e-mails em listas de tarefas inteligentes",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2026-12-29T05:58:13.055293+00:00",
+    "id_message": "3EB0D8C8DF45B7B8D3C8C6"
+  },
+  {
+    "id_unico": "debate-sobre-corrida-pela-agi-e-novos-modelos-mythos-e-astra",
+    "titulo": "Lancamento dos modelos Mythos e Astra reacende debate na industria sobre o alcance real da AGI",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2026-12-29T05:58:20.300053+00:00",
+    "id_message": "3EB049890BE376A06FD42A"
   }
 ]
