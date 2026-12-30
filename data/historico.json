@@ -873,5 +873,40 @@
     "fonte": "The Verge",
     "enviado_em_utc": "2026-12-29T05:58:20.300053+00:00",
     "id_message": "3EB049890BE376A06FD42A"
+  },
+  {
+    "id_unico": "vazamento-falas-diretor-ia-meta-futuro-trabalho-2026-12-29",
+    "titulo": "Vazamento de falas do diretor de IA da Meta expõe divergência sobre impacto no trabalho",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-30T04:58:17.802171+00:00",
+    "id_message": "3EB05255D023E4D84C167B"
+  },
+  {
+    "id_unico": "xpeng-projetos-robos-humanoides-iron-lucratividade-2026-12-29",
+    "titulo": "XPeng projeta que robôs humanoides superarão vendas de carros em lucratividade",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-30T04:58:24.955381+00:00",
+    "id_message": "3EB03D312BA4B13FD3557D"
+  },
+  {
+    "id_unico": "relatorio-mercado-custo-uso-treino-inteligencia-artificial-2027-12-29",
+    "titulo": "Relatório aponta queda nos custos de uso e alta no preço de treino para inteligência artificial em 2027",
+    "fonte": "TechCrunch AI",
+    "enviado_em_utc": "2026-12-30T04:58:32.274304+00:00",
+    "id_message": "3EB02319BFBB4CE9859228"
+  },
+  {
+    "id_unico": "sony-playstation-atualiza-termos-dados-jogadores-treinamento-ia-2026-12-29",
+    "titulo": "Sony atualiza termos do PlayStation e passa a usar dados de jogadores para treinar IA",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-30T04:58:39.441073+00:00",
+    "id_message": "3EB07C7BE8451D2AC83BA4"
+  },
+  {
+    "id_unico": "anthropic-remove-modulo-umber-finch-claude-desktop-coleta-dados-2026-12-29",
+    "titulo": "Anthropic remove módulo do aplicativo Claude acusado de coletar dados de computadores sem autorização",
+    "fonte": "The Verge AI",
+    "enviado_em_utc": "2026-12-30T04:58:50.662243+00:00",
+    "id_message": "3EB0E4E4437D0FDDA31DEE"
   }
 ]
