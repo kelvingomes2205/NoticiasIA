@@ -908,5 +908,47 @@
     "fonte": "The Verge AI",
     "enviado_em_utc": "2026-12-30T04:58:50.662243+00:00",
     "id_message": "3EB0E4E4437D0FDDA31DEE"
+  },
+  {
+    "id_unico": "fbi-investiga-roubo-codigo-gemini-google",
+    "titulo": "FBI investiga ataque cibernético que resultou no roubo de código dos modelos Gemini da Google",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2026-12-31T05:02:04.348100+00:00",
+    "id_message": "3EB08B4BBCD2FF68EB2D4D"
+  },
+  {
+    "id_unico": "nvidia-altera-modelo-negocios-neoclouds-aluguel-direto",
+    "titulo": "Nvidia muda estratégia com neoclouds e passa a alugar chips diretamente a clientes",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2026-12-31T05:02:12.312045+00:00",
+    "id_message": "3EB0B33B7325289A6E0197"
+  },
+  {
+    "id_unico": "onda-incidentes-ciberneticos-ia-2026-auditores-externos",
+    "titulo": "Onda de falhas de segurança em IA em 2026 impulsiona atuação de auditores independentes",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2026-12-31T05:02:19.427653+00:00",
+    "id_message": "3EB0FDABF333F920793649"
+  },
+  {
+    "id_unico": "google-encerra-recurso-camera-coach-pixel",
+    "titulo": "Google encerra o recurso com inteligência artificial Camera Coach nos smartphones Pixel",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2026-12-31T05:02:26.740148+00:00",
+    "id_message": "3EB0F9975C7979B02D7AFF"
+  },
+  {
+    "id_unico": "usuarios-buscam-extensoes-remover-gemini-google-docs",
+    "titulo": "Aumento de pop-ups do Gemini no Google Docs impulsiona busca por bloqueadores de IA",
+    "fonte": "TechCrunch",
+    "enviado_em_utc": "2026-12-31T05:02:50.145601+00:00",
+    "id_message": "3EB067C1E48D2667F10628"
+  },
+  {
+    "id_unico": "chefe-ia-microsoft-preve-incidente-grave-2027",
+    "titulo": "Chefe de inteligência artificial da Microsoft prevê incidente grave com sistemas autônomos em 2027",
+    "fonte": "Olhar Digital",
+    "enviado_em_utc": "2026-12-31T05:02:57.875863+00:00",
+    "id_message": "3EB0C3A53874872DF04144"
   }
 ]
