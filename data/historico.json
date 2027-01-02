@@ -992,5 +992,40 @@
     "fonte": "Brasil Inovador",
     "enviado_em_utc": "2027-01-01T05:23:49.495885+00:00",
     "id_message": "3EB054FAF2FAD493F5BA69"
+  },
+  {
+    "id_unico": "plaud-vazamento-dados-gravadores-ia-2027-01-02",
+    "titulo": "Vazamento de dados expõe gravações privadas de usuários de gravadores de IA da Plaud",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2027-01-02T04:52:45.033751+00:00",
+    "id_message": "3EB029A90B4562CE479140"
+  },
+  {
+    "id_unico": "anthropic-vazamento-titulos-chat-localizacao-sift-2027-01-02",
+    "titulo": "Anthropic admite envio indevido de títulos de chats e localização do Claude para terceiros",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2027-01-02T04:52:51.839613+00:00",
+    "id_message": "3EB0DD2335BE2C769C1D87"
+  },
+  {
+    "id_unico": "eua-entram-em-vigor-novas-leis-regulamentacao-ia-2027-01-02",
+    "titulo": "Novas leis entram em vigor nos Estados Unidos para regulamentar inteligência artificial e centros de dados",
+    "fonte": "The Verge",
+    "enviado_em_utc": "2027-01-02T04:53:01.737164+00:00",
+    "id_message": "3EB0482D2C17FD955D2C8B"
+  },
+  {
+    "id_unico": "redes-sociais-introduzem-ia-controle-algoritmos-2027-01-02",
+    "titulo": "Plataformas de redes sociais lançam ferramentas de IA para permitir controle de algoritmos pelos usuários",
+    "fonte": "TechCrunch",
+    "enviado_em_utc": "2027-01-02T04:53:08.634582+00:00",
+    "id_message": "3EB001506367B9DCDA9F48"
+  },
+  {
+    "id_unico": "eua-exigem-transicao-criptografica-avanco-ia-2027-01-02",
+    "titulo": "Estados Unidos cobram aceleração na transição de sistemas criptográficos perante avanço da IA",
+    "fonte": "cadernomercado.com.br",
+    "enviado_em_utc": "2027-01-02T04:53:15.648446+00:00",
+    "id_message": "3EB00CF3DA82BED617B70D"
   }
 ]
